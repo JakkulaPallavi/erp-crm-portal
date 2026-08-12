@@ -1,5 +1,27 @@
 # Mini ERP + CRM Operations Portal
 
+## Live Deployment
+
+| Service | URL |
+|---|---|
+| Frontend (Live App) | https://frontend-six-beryl-16.vercel.app |
+| Backend API | https://erp-crm-backend-v65n.onrender.com |
+| API Health Check | https://erp-crm-backend-v65n.onrender.com/health |
+| GitHub Repository | https://github.com/JakkulaPallavi/erp-crm-portal |
+| Database | Neon PostgreSQL (project: erp-crm) |
+
+### Demo Login Credentials
+
+All accounts use password: `Password@123`
+
+| Role | Email |
+|---|---|
+| Admin | admin@erpcrm.test |
+| Sales | sales@erpcrm.test |
+| Warehouse | warehouse@erpcrm.test |
+| Accounts | accounts@erpcrm.test |
+
+
 A full-stack ERP/CRM system for a wholesale/distribution company, built as a
 Full Stack Developer case study. Covers customers, products/inventory, and
 sales challans with role-based access for Admin, Sales, Warehouse, and
